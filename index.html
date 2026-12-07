@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jake Yang | Developer Portfolio &amp; Open Source Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="logo">&lt;a1910171 /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#generator">Idea Generator</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle dark/light mode">
+        🌙
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <span class="badge">MLH Global Hack Week: Open Source Week 2026</span>
+      <h1>Hi, I'm <span class="accent">Jake Yang</span>.</h1>
+      <p class="subtitle">
+        A builder exploring web development, developer tools, and open-source software.
+        This lightweight portfolio and hackathon idea generator was built for MLH Global Hack Week.
+      </p>
+      <div class="hero-actions">
+        <a href="#generator" class="btn btn-primary">Try Hackathon Idea Generator</a>
+        <a href="https://github.com/a1910171" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          GitHub (@a1910171)
+        </a>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <h2>Featured Projects</h2>
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="tools">Tools</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+        </div>
+      </div>
+
+      <div id="project-grid" class="card-grid">
+        <article class="card" data-category="web">
+          <div class="card-tag">Web · Open Source</div>
+          <h3>Open Source Portfolio Hub</h3>
+          <p>A zero-dependency personal portfolio with dark/light theme persistence, category filtering, and an interactive idea generator.</p>
+          <div class="tech-list">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="tools">
+          <div class="card-tag">Tools · CLI</div>
+          <h3>Quick Markdown Notes</h3>
+          <p>Lightweight browser-based markdown scratchpad with instant preview and one-click export for hackathon documentation.</p>
+          <div class="tech-list">
+            <span>JavaScript</span><span>LocalStorage</span><span>Markdown</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="ai">
+          <div class="card-tag">AI · Productivity</div>
+          <h3>Hackathon Idea Spark</h3>
+          <p>Curated prompt &amp; project generator that pairs real-world problem statements with beginner-friendly open-source stacks.</p>
+          <div class="tech-list">
+            <span>Vanilla JS</span><span>JSON</span><span>UI/UX</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="generator" class="section container">
+      <div class="generator-box">
+        <div class="generator-head">
+          <h2>⚡ Open Source Hackathon Idea Generator</h2>
+          <p>Stuck on what to build this weekend? Roll a random project idea and save your favorites.</p>
+        </div>
+
+        <div class="generator-controls">
+          <label for="difficulty-select">Difficulty:</label>
+          <select id="difficulty-select">
+            <option value="all">Any Level</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+          </select>
+          <button id="generate-btn" class="btn btn-primary">Generate Idea</button>
+        </div>
+
+        <div id="idea-output" class="idea-card" aria-live="polite">
+          <div class="idea-meta">
+            <span id="idea-level" class="pill">Beginner</span>
+            <span id="idea-stack" class="pill pill-outline">HTML / CSS / JS</span>
+          </div>
+          <h3 id="idea-title">Click "Generate Idea" to get your next open-source project!</h3>
+          <p id="idea-desc">Each generated idea includes a clear problem statement, suggested tech stack, and starter milestone.</p>
+          <div class="idea-actions">
+            <button id="save-idea-btn" class="btn btn-secondary" disabled>Save to Favorites</button>
+            <button id="copy-idea-btn" class="btn btn-secondary" disabled>Copy Idea</button>
+          </div>
+        </div>
+
+        <div class="favorites-wrap">
+          <div class="favorites-head">
+            <h3>Saved Favorites (<span id="fav-count">0</span>)</h3>
+            <button id="clear-fav-btn" class="text-btn">Clear all</button>
+          </div>
+          <ul id="favorites-list" class="favorites-list">
+            <li class="empty-state">No saved ideas yet. Generate one and click "Save to Favorites".</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Core Skills &amp; Interests</h2>
+      <div class="skills-grid">
+        <div class="skill-chip">HTML5 &amp; Semantic Markup</div>
+        <div class="skill-chip">Modern CSS &amp; Responsive Design</div>
+        <div class="skill-chip">JavaScript (ES6+)</div>
+        <div class="skill-chip">Git &amp; GitHub Workflows</div>
+        <div class="skill-chip">Open Source Collaboration</div>
+        <div class="skill-chip">AI-Assisted Prototyping</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-box">
+      <h2>Let's Build Together</h2>
+      <p>Open to collaborating on Global Hack Week challenges, beginner-friendly open-source repos, and web utilities.</p>
+      <a href="https://github.com/a1910171" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Visit My GitHub Profile
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built for MLH Global Hack Week: Open Source Week 2026 · Licensed under MIT</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
